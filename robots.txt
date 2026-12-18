@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wozniak-adrian.github.io/sitemap.xml
